@@ -1,1 +1,7 @@
 
+git pull for changed file
+steps
+edit pullfile
+commit changes
+go to bash
+git pull
